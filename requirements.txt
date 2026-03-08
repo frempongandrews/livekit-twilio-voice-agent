@@ -2,3 +2,5 @@ livekit-agents
 livekit-plugins-google
 python-dotenv
 livekit-plugins-noise-cancellation
+livekit-plugins-openai
+certifi

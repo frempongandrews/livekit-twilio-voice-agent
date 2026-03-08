@@ -1,0 +1,5 @@
+[project]
+  subdomain = "my-first-voice-agent-tr2x45hl"
+
+[agent]
+  id = "CA_W6FaVqUqHUnP"
