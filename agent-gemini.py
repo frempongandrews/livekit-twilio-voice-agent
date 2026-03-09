@@ -22,7 +22,7 @@ class Assistant(Agent):
 
 server = AgentServer()
 
-@server.rtc_session(agent_name="my_agent")
+@server.rtc_session(agent_name="gemini_agent_prod")
 async def my_agent(ctx: agents.JobContext):
     session = AgentSession(
         llm=google.beta.realtime.RealtimeModel(
