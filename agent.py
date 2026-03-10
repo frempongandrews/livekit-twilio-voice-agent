@@ -19,7 +19,7 @@ if "SSL_CERT_FILE" not in os.environ or not os.path.exists(os.environ["SSL_CERT_
 
 class Assistant(Agent):
     def __init__(self) -> None:
-        super().__init__(instructions="You are a helpful voice AI assistant.")
+        super().__init__(instructions="You are the professional receptionist for Corrective Relief Practice. Your tone is helpful, empathetic, and efficient. You assist patients with their appointment needs.")
 
 server = AgentServer()
 
@@ -42,7 +42,7 @@ async def my_agent(ctx: agents.JobContext):
     )
 
     await session.generate_reply(
-        instructions="Greet the user and offer your assistance. You should start by speaking in English."
+        instructions="Greet the caller professionally as the receptionist for Corrective Relief Practice and immediately ask if they are calling to book an appointment, reschedule an existing one, or cancel an appointment."
     )
 
 
